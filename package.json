@@ -1,0 +1,37 @@
+{
+  "name": "energy-ingestion-engine",
+  "version": "1.0.0",
+  "description": "High-Scale Energy Ingestion Engine for Fleet Platform - handles 14.4M+ records daily from Smart Meters and EV Fleets",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "db:init": "node scripts/init-db.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "energy",
+    "telemetry",
+    "iot",
+    "smart-meter",
+    "ev-fleet",
+    "ingestion"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limiter": "^1.3.1",
+    "helmet": "^7.1.0",
+    "joi": "^17.11.0",
+    "morgan": "^1.10.0",
+    "pg": "^8.11.3",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2"
+  }
+}
